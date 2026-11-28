@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "OOO",
+    "OSO",
+    "OOO"
+  ],
+  "key": {
+    "O": [
+      "minecraft:quartz",
+      "#c:gems/quartz"
+    ],
+    "S": "minecraft:oak_sapling"
+  },
+  "result": {
+    "id": "skybonsai:quartz_sapling",
+    "count": 1
+  }
+}

@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "layer0":  "skybonsai:item/gold_acorn_roasted"
+                 },
+    "parent":  "minecraft:item/generated"
+}

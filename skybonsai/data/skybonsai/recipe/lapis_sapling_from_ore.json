@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "OOO",
+    "OSO",
+    "OOO"
+  ],
+  "key": {
+    "O": [
+      "minecraft:lapis_lazuli",
+      "#c:gems/lapis",
+      "#c:ores/lapis"
+    ],
+    "S": "minecraft:oak_sapling"
+  },
+  "result": {
+    "id": "skybonsai:lapis_sapling",
+    "count": 1
+  }
+}

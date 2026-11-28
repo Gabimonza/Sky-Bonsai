@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "all":  "skybonsai:block/lapis_leaves"
+                 },
+    "parent":  "minecraft:block/leaves"
+}

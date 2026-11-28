@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": ["skybonsai:gold_resin_bucket"],
+  "result": {
+    "id": "skybonsai:gold_resin",
+    "count": 1
+  }
+}

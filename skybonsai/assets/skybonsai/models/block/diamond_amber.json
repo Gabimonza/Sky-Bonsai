@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "all":  "skybonsai:block/diamond_amber"
+                 },
+    "parent":  "minecraft:block/cube_all"
+}

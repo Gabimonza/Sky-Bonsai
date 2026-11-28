@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "skybonsai:block/glowstone_log_top",
+    "side": "skybonsai:block/glowstone_log"
+  }
+}

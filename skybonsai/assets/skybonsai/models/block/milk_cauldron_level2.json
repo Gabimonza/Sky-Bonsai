@@ -1,0 +1,11 @@
+﻿{
+    "textures":  {
+                     "content":  "skybonsai:block/milk_still",
+                     "top":  "skybonsai:block/cauldron_top",
+                     "inside":  "skybonsai:block/cauldron_inner",
+                     "bottom":  "skybonsai:block/cauldron_bottom",
+                     "particle":  "skybonsai:block/cauldron_side",
+                     "side":  "skybonsai:block/cauldron_side"
+                 },
+    "parent":  "minecraft:block/template_cauldron_level2"
+}

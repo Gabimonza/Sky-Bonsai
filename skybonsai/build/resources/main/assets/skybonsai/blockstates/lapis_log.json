@@ -1,0 +1,16 @@
+{
+    "variants":  {
+                     "axis=y":  {
+                                    "model":  "skybonsai:block/lapis_log"
+                                },
+                     "axis=x":  {
+                                    "y":  90,
+                                    "model":  "skybonsai:block/lapis_log_horizontal",
+                                    "x":  90
+                                },
+                     "axis=z":  {
+                                    "model":  "skybonsai:block/lapis_log_horizontal",
+                                    "x":  90
+                                }
+                 }
+}

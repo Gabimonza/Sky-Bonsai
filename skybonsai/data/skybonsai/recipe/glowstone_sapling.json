@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ARA",
+    "RSR",
+    "ARA"
+  ],
+  "key": {
+    "A": "skybonsai:glowstone_acorn",
+    "R": "skybonsai:glowstone_resin",
+    "S": "minecraft:oak_sapling"
+  },
+  "result": {
+    "id": "skybonsai:glowstone_sapling",
+    "count": 1
+  }
+}

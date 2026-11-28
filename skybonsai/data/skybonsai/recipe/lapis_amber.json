@@ -1,0 +1,17 @@
+﻿{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ARA",
+    "RAR",
+    "ARA"
+  ],
+  "key": {
+    "A": "skybonsai:lapis_acorn",
+    "R": "skybonsai:lapis_resin"
+  },
+  "result": {
+    "id": "skybonsai:lapis_amber",
+    "count": 1
+  }
+}

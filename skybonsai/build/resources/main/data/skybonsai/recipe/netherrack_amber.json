@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ARA",
+    "RAR",
+    "ARA"
+  ],
+  "key": {
+    "A": "skybonsai:netherrack_acorn",
+    "R": "skybonsai:netherrack_resin"
+  },
+  "result": {
+    "id": "skybonsai:netherrack_amber",
+    "count": 1
+  }
+}

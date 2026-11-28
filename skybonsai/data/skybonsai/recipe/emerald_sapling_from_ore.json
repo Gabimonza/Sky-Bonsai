@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "OOO",
+    "OSO",
+    "OOO"
+  ],
+  "key": {
+    "O": [
+      "minecraft:emerald",
+      "#c:gems/emerald",
+      "#c:ores/emerald"
+    ],
+    "S": "minecraft:oak_sapling"
+  },
+  "result": {
+    "id": "skybonsai:emerald_sapling",
+    "count": 1
+  }
+}

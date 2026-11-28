@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "ingredient": "skybonsai:glowstone_acorn",
+  "result": {
+    "id": "skybonsai:glowstone_acorn_roasted"
+  }
+}

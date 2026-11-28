@@ -1,0 +1,17 @@
+﻿{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ARA",
+    "RAR",
+    "ARA"
+  ],
+  "key": {
+    "A": "skybonsai:copper_acorn",
+    "R": "skybonsai:copper_resin"
+  },
+  "result": {
+    "id": "skybonsai:copper_amber",
+    "count": 1
+  }
+}

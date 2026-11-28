@@ -1,0 +1,12 @@
+﻿{
+  "type": "minecraft:crafting_shapeless",
+  "category": "decorations",
+  "ingredients": [
+    "skybonsai:bonsai_pot",
+    "minecraft:hopper"
+  ],
+  "result": {
+    "id": "skybonsai:hopping_bonsai_pot",
+    "count": 1
+  }
+}

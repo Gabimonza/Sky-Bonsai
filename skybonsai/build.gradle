@@ -1,0 +1,68 @@
+plugins {
+    id 'net.neoforged.moddev' version '2.0.141'
+}
+
+version = project.mod_version
+group = project.mod_group_id
+
+base {
+    archivesName = project.mod_id
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(25)
+    }
+}
+
+neoForge {
+    version = project.neo_version
+
+    runs {
+        client {
+            client()
+        }
+        server {
+            server()
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+repositories {
+    mavenLocal()
+    maven { url = 'https://maven.neoforged.net/releases' }
+}
+
+dependencies {
+    compileOnly files('../versiones/skybonsai-3.6.0.jar')
+    compileOnly files('libs/Jade-mc26.1-NeoForge-26.1.12.jar')
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+tasks.named('processResources') {
+    from('assets') {
+        into('assets')
+    }
+    from('data') {
+        into('data')
+    }
+    from('META-INF') {
+        into('META-INF')
+    }
+    from('pack.mcmeta')
+}
+
+tasks.named('jar') {
+    from { zipTree('../versiones/skybonsai-3.6.0.jar') }
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+}
+

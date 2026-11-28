@@ -1,0 +1,10 @@
+﻿{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.35,
+  "ingredient": "skybonsai:netherite_acorn",
+  "result": {
+    "id": "skybonsai:netherite_acorn_roasted"
+  }
+}

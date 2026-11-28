@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "OOO",
+    "OSO",
+    "OOO"
+  ],
+  "key": {
+    "O": [
+      "minecraft:redstone",
+      "#c:dusts/redstone",
+      "#c:ores/redstone"
+    ],
+    "S": "minecraft:oak_sapling"
+  },
+  "result": {
+    "id": "skybonsai:redstone_sapling",
+    "count": 1
+  }
+}

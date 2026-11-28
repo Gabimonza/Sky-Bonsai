@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "OOO",
+    "OSO",
+    "OOO"
+  ],
+  "key": {
+    "O": [
+      "minecraft:copper_ingot",
+      "#c:ingots/copper",
+      "#c:raw_materials/copper",
+      "#c:ores/copper"
+    ],
+    "S": "minecraft:oak_sapling"
+  },
+  "result": {
+    "id": "skybonsai:copper_sapling",
+    "count": 1
+  }
+}

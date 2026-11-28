@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "skybonsai:block/netherrack_sapling"
+  }
+}

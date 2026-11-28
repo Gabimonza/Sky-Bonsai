@@ -1,0 +1,10 @@
+﻿{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.35,
+  "ingredient": "skybonsai:iron_acorn",
+  "result": {
+    "id": "skybonsai:iron_acorn_roasted"
+  }
+}

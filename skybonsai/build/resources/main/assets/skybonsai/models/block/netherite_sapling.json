@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "cross":  "skybonsai:block/netherite_sapling"
+                 },
+    "parent":  "minecraft:block/cross"
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": ["skybonsai:coal_resin_bucket"],
+  "result": {
+    "id": "skybonsai:coal_resin",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+    "variants":  {
+                     "axis=y":  {
+                                    "model":  "skybonsai:block/redstone_log"
+                                },
+                     "axis=x":  {
+                                    "y":  90,
+                                    "model":  "skybonsai:block/redstone_log_horizontal",
+                                    "x":  90
+                                },
+                     "axis=z":  {
+                                    "model":  "skybonsai:block/redstone_log_horizontal",
+                                    "x":  90
+                                }
+                 }
+}

@@ -1,0 +1,6 @@
+﻿{
+    "model":  {
+                  "model":  "skybonsai:item/redstone_resin_bucket",
+                  "type":  "minecraft:model"
+              }
+}

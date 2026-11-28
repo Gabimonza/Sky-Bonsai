@@ -1,0 +1,17 @@
+﻿{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ARA",
+    "RAR",
+    "ARA"
+  ],
+  "key": {
+    "A": "skybonsai:gold_acorn",
+    "R": "skybonsai:gold_resin"
+  },
+  "result": {
+    "id": "skybonsai:gold_amber",
+    "count": 1
+  }
+}

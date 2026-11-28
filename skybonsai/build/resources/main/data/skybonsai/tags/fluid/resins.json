@@ -1,0 +1,30 @@
+{
+  "values": [
+    "skybonsai:iron_resin",
+    "skybonsai:iron_resin_flowing",
+    "skybonsai:gold_resin",
+    "skybonsai:gold_resin_flowing",
+    "skybonsai:lapis_resin",
+    "skybonsai:lapis_resin_flowing",
+    "skybonsai:redstone_resin",
+    "skybonsai:redstone_resin_flowing",
+    "skybonsai:diamond_resin",
+    "skybonsai:diamond_resin_flowing",
+    "skybonsai:coal_resin",
+    "skybonsai:coal_resin_flowing",
+    "skybonsai:copper_resin",
+    "skybonsai:copper_resin_flowing",
+    "skybonsai:emerald_resin",
+    "skybonsai:emerald_resin_flowing",
+    "skybonsai:netherite_resin",
+    "skybonsai:netherite_resin_flowing",
+    "skybonsai:quartz_resin",
+    "skybonsai:quartz_resin_flowing",
+    "skybonsai:glowstone_resin",
+    "skybonsai:glowstone_resin_flowing",
+    "skybonsai:obsidian_resin",
+    "skybonsai:obsidian_resin_flowing",
+    "skybonsai:netherrack_resin",
+    "skybonsai:netherrack_resin_flowing"
+  ]
+}

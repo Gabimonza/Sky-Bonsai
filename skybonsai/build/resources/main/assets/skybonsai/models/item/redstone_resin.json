@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "layer0":  "skybonsai:item/redstone_resin"
+                 },
+    "parent":  "minecraft:item/generated"
+}

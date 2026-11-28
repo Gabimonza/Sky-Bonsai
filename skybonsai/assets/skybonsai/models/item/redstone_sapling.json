@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "layer0":  "skybonsai:block/redstone_sapling"
+                 },
+    "parent":  "minecraft:item/generated"
+}

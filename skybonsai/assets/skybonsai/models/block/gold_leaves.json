@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "all":  "skybonsai:block/gold_leaves"
+                 },
+    "parent":  "minecraft:block/leaves"
+}

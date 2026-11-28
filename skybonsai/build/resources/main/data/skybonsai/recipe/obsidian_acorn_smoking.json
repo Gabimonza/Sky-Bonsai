@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "ingredient": "skybonsai:obsidian_acorn",
+  "result": {
+    "id": "skybonsai:obsidian_acorn_roasted"
+  }
+}

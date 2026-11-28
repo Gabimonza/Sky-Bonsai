@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": ["skybonsai:lapis_resin_bucket"],
+  "result": {
+    "id": "skybonsai:lapis_resin",
+    "count": 1
+  }
+}

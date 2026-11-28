@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": ["skybonsai:netherrack_resin_bucket"],
+  "result": {
+    "id": "skybonsai:netherrack_resin",
+    "count": 1
+  }
+}

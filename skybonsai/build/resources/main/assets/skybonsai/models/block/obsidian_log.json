@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "skybonsai:block/obsidian_log_top",
+    "side": "skybonsai:block/obsidian_log"
+  }
+}

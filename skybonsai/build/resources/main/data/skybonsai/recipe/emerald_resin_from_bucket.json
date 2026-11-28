@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": ["skybonsai:emerald_resin_bucket"],
+  "result": {
+    "id": "skybonsai:emerald_resin",
+    "count": 1
+  }
+}

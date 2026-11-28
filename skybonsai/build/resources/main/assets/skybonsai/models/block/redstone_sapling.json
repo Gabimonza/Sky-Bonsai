@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "cross":  "skybonsai:block/redstone_sapling"
+                 },
+    "parent":  "minecraft:block/cross"
+}
