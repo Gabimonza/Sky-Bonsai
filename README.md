@@ -2,6 +2,11 @@
 
 Sky Bonsai es un mod para NeoForge que permite cultivar recursos mediante árboles bonsái. Cada tipo de recurso tiene su propio retoño, bellotas, madera, hojas, ámbar y resina.
 
+copila con 
+```text
+gradle clean build --no-daemon --console=plain
+```
+
 ## Información del proyecto
 
 - **ID del mod:** `skybonsai`
