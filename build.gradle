@@ -40,7 +40,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly files('../versiones/skybonsai-3.6.0.jar')
+    compileOnly files('versiones/skybonsai-3.6.0.jar')
     compileOnly files('libs/Jade-mc26.1-NeoForge-26.1.12.jar')
 }
 
@@ -62,7 +62,7 @@ tasks.named('processResources') {
 }
 
 tasks.named('jar') {
-    from { zipTree('../versiones/skybonsai-3.6.0.jar') }
+    from { zipTree('versiones/skybonsai-3.6.0.jar') }
     duplicatesStrategy = DuplicatesStrategy.EXCLUDE
 }
 

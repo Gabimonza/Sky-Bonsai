@@ -219,8 +219,24 @@ skybonsai/
 │   ├── lang/
 │   ├── models/
 │   └── textures/
-└── data/skybonsai/
-    └── recipe/
+└── data/
+    ├── minecraft/
+    │   └──tags/
+    │       ├── block/
+    │       │   └──mineable/
+    │       └── items/
+    ├── neoforge/
+    │   └──data_maps
+    │       ├── block/
+    │       │   └──mineable/
+    │       └── items/
+    └── skybonsai/
+        ├── loot_table/
+        │   └── blocks/
+        ├── recipe/
+        └── tags/
+            ├── fluid/
+            └── item/
 ```
 
 ## Paquetes principales
