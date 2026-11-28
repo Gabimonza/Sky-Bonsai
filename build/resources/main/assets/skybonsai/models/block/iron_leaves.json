@@ -1,6 +1,0 @@
-{
-    "textures":  {
-                     "all":  "skybonsai:block/iron_leaves"
-                 },
-    "parent":  "minecraft:block/leaves"
-}

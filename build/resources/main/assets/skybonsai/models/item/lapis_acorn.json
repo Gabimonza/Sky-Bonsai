@@ -1,6 +1,0 @@
-{
-    "textures":  {
-                     "layer0":  "skybonsai:item/lapis_acorn"
-                 },
-    "parent":  "minecraft:item/generated"
-}

@@ -1,6 +1,0 @@
-{
-    "textures":  {
-                     "layer0":  "skybonsai:block/diamond_sapling"
-                 },
-    "parent":  "minecraft:item/generated"
-}

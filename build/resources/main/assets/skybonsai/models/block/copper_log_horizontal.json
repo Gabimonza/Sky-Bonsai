@@ -1,7 +1,0 @@
-{
-    "textures":  {
-                     "end":  "skybonsai:block/copper_log_top",
-                     "side":  "skybonsai:block/copper_log"
-                 },
-    "parent":  "minecraft:block/cube_column_horizontal"
-}

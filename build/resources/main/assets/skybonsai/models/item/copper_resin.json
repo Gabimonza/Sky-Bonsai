@@ -1,6 +1,0 @@
-{
-    "textures":  {
-                     "layer0":  "skybonsai:item/copper_resin"
-                 },
-    "parent":  "minecraft:item/generated"
-}

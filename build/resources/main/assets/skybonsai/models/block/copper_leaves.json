@@ -1,6 +1,0 @@
-{
-    "textures":  {
-                     "all":  "skybonsai:block/copper_leaves"
-                 },
-    "parent":  "minecraft:block/leaves"
-}

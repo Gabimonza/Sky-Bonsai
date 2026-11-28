@@ -1,6 +1,0 @@
-{
-    "textures":  {
-                     "layer0":  "skybonsai:item/redstone_acorn_roasted"
-                 },
-    "parent":  "minecraft:item/generated"
-}

@@ -1,6 +1,0 @@
-{
-    "textures":  {
-                     "all":  "skybonsai:block/netherite_leaves"
-                 },
-    "parent":  "minecraft:block/leaves"
-}

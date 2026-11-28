@@ -1,6 +1,0 @@
-﻿{
-    "textures":  {
-                     "layer0":  "skybonsai:item/netherrack_resin_bucket"
-                 },
-    "parent":  "minecraft:item/generated"
-}

@@ -1,6 +1,0 @@
-{
-    "textures":  {
-                     "layer0":  "skybonsai:block/netherite_sapling"
-                 },
-    "parent":  "minecraft:item/generated"
-}

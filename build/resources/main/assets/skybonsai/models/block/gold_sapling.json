@@ -1,6 +1,0 @@
-{
-    "textures":  {
-                     "cross":  "skybonsai:block/gold_sapling"
-                 },
-    "parent":  "minecraft:block/cross"
-}

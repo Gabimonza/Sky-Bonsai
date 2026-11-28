@@ -1,6 +1,0 @@
-{
-    "textures":  {
-                     "all":  "skybonsai:block/diamond_leaves"
-                 },
-    "parent":  "minecraft:block/leaves"
-}
